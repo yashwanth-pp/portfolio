@@ -74,6 +74,16 @@ export const SKILLS = [
     items: 'C, C++, Python',
   },
   {
+    icon: 'layout',
+    title: 'Web Development',
+    items: 'HTML, CSS, JavaScript, React.js',
+  },
+  {
+    icon: 'sparkle',
+    title: 'UI Frameworks',
+    items: 'Bootstrap, Material UI',
+  },
+  {
     icon: 'database',
     title: 'Database',
     items: 'MySQL',
@@ -87,6 +97,11 @@ export const SKILLS = [
     icon: 'sparkle',
     title: 'Notebooks',
     items: 'Google Colab',
+  },
+  {
+    icon: 'code',
+    title: 'Developer Tools',
+    items: 'VS Code, Git, GitHub',
   },
 ];
 
