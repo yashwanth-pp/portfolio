@@ -378,65 +378,6 @@
 /* ============================================
    SKILLS SECTION
    ============================================ */
-.toolkit-heading {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 24px;
-  margin-bottom: 22px;
-}
-
-.toolkit-heading .subsection-heading {
-  margin-bottom: 0;
-}
-
-.toolkit-animation {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  margin: 0;
-}
-
-.toolkit-animation__visual {
-  position: relative;
-  flex: 0 0 84px;
-  width: 84px;
-  height: 84px;
-  overflow: hidden;
-  border: 1px solid var(--border);
-  border-radius: var(--radius-md);
-  background: #fff;
-}
-
-.toolkit-animation__visual picture {
-  position: absolute;
-  inset: 0;
-}
-
-.toolkit-animation__visual img {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  width: 540px;
-  max-width: none;
-  height: 540px;
-  transform: translate(-50%, -50%);
-}
-
-.toolkit-animation__credit {
-  max-width: 180px;
-  margin: 0;
-  color: var(--text-secondary);
-  font-size: 0.72rem;
-  line-height: 1.45;
-}
-
-.toolkit-animation__credit a {
-  color: var(--text-primary);
-  text-decoration: underline;
-  text-underline-offset: 2px;
-}
-
 .skills-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -1443,12 +1384,6 @@ a.contact-item__value:hover {
 @media (max-width: 768px) {
   .about-lead-card {
     padding-left: 18px;
-  }
-
-  .toolkit-heading {
-    align-items: flex-start;
-    flex-direction: column;
-    gap: 14px;
   }
 
   .skills-grid {
