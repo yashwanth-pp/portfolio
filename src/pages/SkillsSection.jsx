@@ -17,7 +17,7 @@ export function SkillsSection() {
 
         <div className="skills-grid">
           {SKILLS.map((skill, idx) => (
-            <Reveal key={skill.title} delay={idx * 70}>
+            <Reveal key={skill.title} delay={idx * 90} variant="scale">
               <article className="card skill-card">
                 <div className="icon-box">
                   <Icon name={skill.icon} size={20} />
