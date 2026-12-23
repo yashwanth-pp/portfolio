@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <title>Illustrative Smart Campus dashboard</title>
+  <desc>A conceptual college management dashboard mockup, not a screenshot of the project.</desc>
+  <defs>
+    <linearGradient id="canvas" x1="120" y1="36" x2="1050" y2="650" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F5F3EC"/>
+      <stop offset="1" stop-color="#E9E7DE"/>
+    </linearGradient>
+    <linearGradient id="chart" x1="420" y1="430" x2="780" y2="280" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#315D43" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#315D43" stop-opacity=".28"/>
+    </linearGradient>
+    <filter id="shadow" x="170" y="35" width="1030" height="650" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#27362B" flood-opacity=".12"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="675" fill="url(#canvas)"/>
+  <rect x="30" y="30" width="1140" height="615" rx="18" fill="#FCFBF7" filter="url(#shadow)"/>
+  <path d="M48 30h205v615H48a18 18 0 0 1-18-18V48a18 18 0 0 1 18-18Z" fill="#234A34"/>
+  <circle cx="74" cy="76" r="20" fill="#F4F2EB"/>
+  <path d="M66 79V69l8-5 8 5v10l-8 5-8-5Z" stroke="#315D43" stroke-width="2"/>
+  <text x="105" y="73" fill="#fffefa" font-family="Arial, sans-serif" font-size="17" font-weight="700">Smart Campus</text>
+  <text x="105" y="91" fill="#B9C9BD" font-family="Arial, sans-serif" font-size="10">CAMPUS MANAGEMENT</text>
+  <text x="56" y="143" fill="#AFC2B4" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.5">WORKSPACE</text>
+  <rect x="46" y="160" width="173" height="39" rx="8" fill="#FFFFFF" fill-opacity=".12"/>
+  <rect x="61" y="173" width="13" height="13" rx="3" stroke="#F5F3EC" stroke-width="1.5"/>
+  <path d="M64 179h7M67.5 175.5v7" stroke="#F5F3EC" stroke-width="1.5"/>
+  <text x="86" y="184" fill="#FFF" font-family="Arial, sans-serif" font-size="13" font-weight="600">Overview</text>
+  <circle cx="67" cy="229" r="6" stroke="#B9C9BD" stroke-width="1.5"/>
+  <path d="M58 245c1.5-7 5-10 9-10s7.5 3 9 10" stroke="#B9C9BD" stroke-width="1.5"/>
+  <text x="86" y="234" fill="#D6E0D8" font-family="Arial, sans-serif" font-size="13">Students</text>
+  <rect x="60" y="266" width="14" height="12" rx="2" stroke="#B9C9BD" stroke-width="1.5"/>
+  <path d="M63 266v-4h8v4M63 271h8M63 275h5" stroke="#B9C9BD" stroke-width="1.5"/>
+  <text x="86" y="276" fill="#D6E0D8" font-family="Arial, sans-serif" font-size="13">Courses</text>
+  <path d="M60 311h14M60 317h14M60 323h9" stroke="#B9C9BD" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="86" y="320" fill="#D6E0D8" font-family="Arial, sans-serif" font-size="13">Departments</text>
+  <path d="M61 356h12v12H61zM64 352v4M70 352v4M64 360h6M64 364h4" stroke="#B9C9BD" stroke-width="1.4"/>
+  <text x="86" y="366" fill="#D6E0D8" font-family="Arial, sans-serif" font-size="13">Events</text>
+  <path d="M55 590h163" stroke="#FFFFFF" stroke-opacity=".16"/>
+  <circle cx="70" cy="615" r="13" fill="#D9E5D9"/>
+  <text x="66" y="619" fill="#234A34" font-family="Arial, sans-serif" font-size="10" font-weight="700">YP</text>
+  <text x="92" y="612" fill="#FFF" font-family="Arial, sans-serif" font-size="11" font-weight="600">Administrator</text>
+  <text x="92" y="627" fill="#B9C9BD" font-family="Arial, sans-serif" font-size="9">Campus portal</text>
+
+  <text x="286" y="83" fill="#858980" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.5">ILLUSTRATIVE DASHBOARD</text>
+  <text x="286" y="116" fill="#242923" font-family="Georgia, serif" font-size="28">Campus overview</text>
+  <text x="286" y="139" fill="#73796F" font-family="Arial, sans-serif" font-size="12">A single place for everyday college information.</text>
+  <circle cx="1105" cy="91" r="18" fill="#E8EEE7"/>
+  <text x="1098" y="95" fill="#315D43" font-family="Arial, sans-serif" font-size="10" font-weight="700">YP</text>
+  <text x="1045" y="126" fill="#61675F" font-family="Arial, sans-serif" font-size="10">ADMIN</text>
+
+  <rect x="284" y="165" width="250" height="105" rx="11" fill="#FFF" stroke="#E8E6DE"/>
+  <rect x="552" y="165" width="250" height="105" rx="11" fill="#FFF" stroke="#E8E6DE"/>
+  <rect x="820" y="165" width="320" height="105" rx="11" fill="#FFF" stroke="#E8E6DE"/>
+  <text x="305" y="193" fill="#747A71" font-family="Arial, sans-serif" font-size="11">ENROLLED STUDENTS</text>
+  <text x="305" y="232" fill="#242923" font-family="Georgia, serif" font-size="31">2,480</text>
+  <rect x="472" y="188" width="38" height="38" rx="10" fill="#EAF0EA"/>
+  <circle cx="486" cy="200" r="5" stroke="#315D43" stroke-width="1.5"/>
+  <path d="M477 216c1-6 4-9 9-9s8 3 9 9" stroke="#315D43" stroke-width="1.5"/>
+  <text x="574" y="193" fill="#747A71" font-family="Arial, sans-serif" font-size="11">ACTIVE COURSES</text>
+  <text x="574" y="232" fill="#242923" font-family="Georgia, serif" font-size="31">64</text>
+  <rect x="740" y="188" width="38" height="38" rx="10" fill="#F5EEE4"/>
+  <path d="M751 199h16v13h-16zM754 196h10M755 203h8M755 207h6" stroke="#A96643" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="842" y="193" fill="#747A71" font-family="Arial, sans-serif" font-size="11">UPCOMING EVENTS</text>
+  <text x="842" y="232" fill="#242923" font-family="Georgia, serif" font-size="31">12</text>
+  <rect x="1076" y="188" width="38" height="38" rx="10" fill="#EAF0EA"/>
+  <rect x="1087" y="198" width="16" height="16" rx="2" stroke="#315D43" stroke-width="1.5"/>
+  <path d="M1091 195v6M1099 195v6M1087 204h16" stroke="#315D43" stroke-width="1.4"/>
+
+  <rect x="284" y="291" width="526" height="324" rx="11" fill="#FFF" stroke="#E8E6DE"/>
+  <text x="307" y="321" fill="#242923" font-family="Arial, sans-serif" font-size="14" font-weight="700">Student enrollment</text>
+  <text x="307" y="340" fill="#858980" font-family="Arial, sans-serif" font-size="10">Overview by academic year</text>
+  <path d="M328 555H785M328 500H785M328 445H785M328 390H785" stroke="#ECEAE3" stroke-width="1"/>
+  <path d="M354 511 418 482 484 496 550 426 617 447 683 392 751 369V555H354Z" fill="url(#chart)"/>
+  <path d="m354 511 64-29 66 14 66-70 67 21 66-55 68-23" stroke="#315D43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="354" cy="511" r="4" fill="#315D43"/><circle cx="418" cy="482" r="4" fill="#315D43"/><circle cx="484" cy="496" r="4" fill="#315D43"/><circle cx="550" cy="426" r="4" fill="#315D43"/><circle cx="617" cy="447" r="4" fill="#315D43"/><circle cx="683" cy="392" r="4" fill="#315D43"/><circle cx="751" cy="369" r="4" fill="#315D43"/>
+  <text x="349" y="578" fill="#858980" font-family="Arial, sans-serif" font-size="10">2020</text>
+  <text x="414" y="578" fill="#858980" font-family="Arial, sans-serif" font-size="10">2021</text>
+  <text x="480" y="578" fill="#858980" font-family="Arial, sans-serif" font-size="10">2022</text>
+  <text x="546" y="578" fill="#858980" font-family="Arial, sans-serif" font-size="10">2023</text>
+  <text x="613" y="578" fill="#858980" font-family="Arial, sans-serif" font-size="10">2024</text>
+  <text x="679" y="578" fill="#858980" font-family="Arial, sans-serif" font-size="10">2025</text>
+  <text x="744" y="578" fill="#858980" font-family="Arial, sans-serif" font-size="10">2026</text>
+
+  <rect x="830" y="291" width="310" height="324" rx="11" fill="#FFF" stroke="#E8E6DE"/>
+  <text x="853" y="321" fill="#242923" font-family="Arial, sans-serif" font-size="14" font-weight="700">Recent activity</text>
+  <text x="853" y="340" fill="#858980" font-family="Arial, sans-serif" font-size="10">Updates across campus</text>
+  <circle cx="866" cy="382" r="14" fill="#EAF0EA"/>
+  <path d="M861 383h10M866 378v10" stroke="#315D43" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="890" y="379" fill="#343A34" font-family="Arial, sans-serif" font-size="11" font-weight="600">Course records updated</text>
+  <text x="890" y="395" fill="#858980" font-family="Arial, sans-serif" font-size="9">Academic office · 10:42 AM</text>
+  <path d="M853 415h264" stroke="#ECEAE3"/>
+  <circle cx="866" cy="449" r="14" fill="#F5EEE4"/>
+  <path d="M861 449h10M866 444v10M862 446l8 6M870 446l-8 6" stroke="#A96643" stroke-width="1.3" stroke-linecap="round"/>
+  <text x="890" y="446" fill="#343A34" font-family="Arial, sans-serif" font-size="11" font-weight="600">New event scheduled</text>
+  <text x="890" y="462" fill="#858980" font-family="Arial, sans-serif" font-size="9">Student affairs · Yesterday</text>
+  <path d="M853 482h264" stroke="#ECEAE3"/>
+  <circle cx="866" cy="516" r="14" fill="#EAF0EA"/>
+  <path d="M861 515h10M861 519h7M861 511h8" stroke="#315D43" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="890" y="513" fill="#343A34" font-family="Arial, sans-serif" font-size="11" font-weight="600">Department directory</text>
+  <text x="890" y="529" fill="#858980" font-family="Arial, sans-serif" font-size="9">Information services · 2 days ago</text>
+  <rect x="853" y="561" width="264" height="31" rx="6" fill="#F4F5F0"/>
+  <text x="918" y="581" fill="#315D43" font-family="Arial, sans-serif" font-size="10" font-weight="600">Conceptual interface preview</text>
+</svg>

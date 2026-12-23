@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <title>Illustrative brain MRI analysis</title>
+  <desc>A conceptual MRI slice and feature-learning visualization for a portfolio project; this is not a diagnostic scan.</desc>
+  <defs>
+    <linearGradient id="backdrop" x1="54" y1="0" x2="1120" y2="675" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#25362B"/>
+      <stop offset="1" stop-color="#111A15"/>
+    </linearGradient>
+    <radialGradient id="scan" cx="0" cy="0" r="1" gradientTransform="matrix(0 233 -233 0 480 336)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D2D3CC"/>
+      <stop offset=".58" stop-color="#92968F"/>
+      <stop offset=".83" stop-color="#606660"/>
+      <stop offset="1" stop-color="#353D37"/>
+    </radialGradient>
+    <radialGradient id="lesion" cx="0" cy="0" r="1" gradientTransform="matrix(28 34 -34 28 558 315)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F2B774" stop-opacity=".82"/>
+      <stop offset="1" stop-color="#D38148" stop-opacity=".08"/>
+    </radialGradient>
+    <filter id="glow" x="507" y="267" width="105" height="105" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="675" fill="url(#backdrop)"/>
+  <circle cx="1030" cy="112" r="220" fill="#315D43" fill-opacity=".12"/>
+  <text x="52" y="58" fill="#D9E2D9" font-family="Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="2">AI RESEARCH PROJECT</text>
+  <text x="52" y="86" fill="#FFFDF7" font-family="Georgia, serif" font-size="24">Spatiotemporal MRI analysis</text>
+  <text x="52" y="108" fill="#A7B2A8" font-family="Arial, sans-serif" font-size="11">Illustrative visualization · Not a diagnostic scan</text>
+  <rect x="50" y="132" width="790" height="493" rx="14" fill="#1B2820" stroke="#526454" stroke-opacity=".55"/>
+  <text x="76" y="166" fill="#B4C0B5" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.5">MRI SLICE / CONCEPT</text>
+  <rect x="76" y="185" width="738" height="414" rx="9" fill="#0F1712"/>
+  <path d="M445 208c-108 0-190 76-190 174 0 92 77 163 190 190 113-27 190-98 190-190 0-98-82-174-190-174Z" fill="url(#scan)" stroke="#D8DBD4" stroke-opacity=".55" stroke-width="2"/>
+  <path d="M445 226c-18 25-26 57-25 91 0 41 13 72 25 86 13-14 26-45 26-86 1-34-7-66-26-91Z" fill="#383F39" fill-opacity=".72"/>
+  <path d="M431 246c-21-19-48-28-76-17-32 13-49 43-45 78 3 22 17 38 39 48 20 9 35 25 40 48 5 21 23 43 48 50" stroke="#E2E3DD" stroke-opacity=".5" stroke-width="4" stroke-linecap="round"/>
+  <path d="M459 246c21-19 48-28 76-17 32 13 49 43 45 78-3 22-17 38-39 48-20 9-35 25-40 48-5 21-23 43-48 50" stroke="#E2E3DD" stroke-opacity=".5" stroke-width="4" stroke-linecap="round"/>
+  <path d="M297 346c19-20 43-26 65-19M312 379c19-12 37-13 53-4M328 414c16-8 32-6 47 5M365 287c-7 18-5 34 8 48M370 459c12-14 26-19 43-16M593 346c-19-20-43-26-65-19M578 379c-19-12-37-13-53-4M562 414c-16-8-32-6-47 5M525 287c7 18 5 34-8 48M520 459c-12-14-26-19-43-16" stroke="#F0F0EA" stroke-opacity=".38" stroke-width="3" stroke-linecap="round"/>
+  <path d="M417 316c9-8 17-11 28-10M445 306v32M474 316c-9-8-17-11-28-10" stroke="#F3F3ED" stroke-opacity=".55" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="558" cy="315" rx="34" ry="40" fill="#E39A5B" fill-opacity=".45" filter="url(#glow)"/>
+  <ellipse cx="558" cy="315" rx="24" ry="30" fill="url(#lesion)" stroke="#F1B878" stroke-width="2" stroke-dasharray="5 5"/>
+  <circle cx="558" cy="315" r="4" fill="#FFE0AE"/>
+  <path d="M581 301 654 269h67" stroke="#F1B878" stroke-width="1.5"/>
+  <rect x="647" y="247" width="134" height="42" rx="6" fill="#27372C" stroke="#829080" stroke-opacity=".55"/>
+  <text x="659" y="264" fill="#E8C18E" font-family="Arial, sans-serif" font-size="9" font-weight="700">FEATURE REGION</text>
+  <text x="659" y="279" fill="#D6DDD5" font-family="Arial, sans-serif" font-size="9">Illustrative overlay</text>
+  <path d="M97 565h690" stroke="#869286" stroke-opacity=".28"/>
+  <text x="98" y="584" fill="#A7B2A8" font-family="Arial, sans-serif" font-size="9">AXIAL VIEW · CONCEPTUAL</text>
+  <text x="681" y="584" fill="#A7B2A8" font-family="Arial, sans-serif" font-size="9">SEQUENCE LEARNING</text>
+
+  <rect x="861" y="132" width="289" height="493" rx="14" fill="#1B2820" stroke="#526454" stroke-opacity=".55"/>
+  <text x="886" y="169" fill="#F4F2EB" font-family="Arial, sans-serif" font-size="14" font-weight="700">Slice sequence</text>
+  <text x="886" y="189" fill="#A7B2A8" font-family="Arial, sans-serif" font-size="10">Spatial + inter-slice context</text>
+  <rect x="886" y="210" width="239" height="86" rx="8" fill="#111A15" stroke="#3B4B3E"/>
+  <circle cx="927" cy="253" r="25" fill="#747A73"/>
+  <path d="M927 231c-14 0-23 10-23 22s9 21 23 25c14-4 23-13 23-25s-9-22-23-22Z" fill="#BFC2BA"/>
+  <path d="M927 236v33M916 243c5 3 7 8 7 13M938 243c-5 3-7 8-7 13" stroke="#666D66" stroke-width="2"/>
+  <text x="970" y="248" fill="#E5E8E1" font-family="Arial, sans-serif" font-size="10" font-weight="600">Slice 01</text>
+  <text x="970" y="265" fill="#9AA69B" font-family="Arial, sans-serif" font-size="9">Input volume</text>
+  <path d="M1005 298v20" stroke="#8D9A8D" stroke-width="1.5" stroke-dasharray="3 4"/>
+  <path d="m1001 314 4 5 4-5" stroke="#8D9A8D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="886" y="322" width="239" height="86" rx="8" fill="#111A15" stroke="#3B4B3E"/>
+  <circle cx="927" cy="365" r="25" fill="#747A73"/>
+  <path d="M927 343c-14 0-23 10-23 22s9 21 23 25c14-4 23-13 23-25s-9-22-23-22Z" fill="#BFC2BA"/>
+  <path d="M927 348v33M916 355c5 3 7 8 7 13M938 355c-5 3-7 8-7 13" stroke="#666D66" stroke-width="2"/>
+  <ellipse cx="933" cy="361" rx="6" ry="8" fill="#E4A466" fill-opacity=".8"/>
+  <text x="970" y="360" fill="#E5E8E1" font-family="Arial, sans-serif" font-size="10" font-weight="600">Slice 02</text>
+  <text x="970" y="377" fill="#9AA69B" font-family="Arial, sans-serif" font-size="9">Feature extraction</text>
+  <path d="M1005 410v20" stroke="#8D9A8D" stroke-width="1.5" stroke-dasharray="3 4"/>
+  <path d="m1001 426 4 5 4-5" stroke="#8D9A8D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="886" y="434" width="239" height="86" rx="8" fill="#111A15" stroke="#3B4B3E"/>
+  <circle cx="927" cy="477" r="25" fill="#747A73"/>
+  <path d="M927 455c-14 0-23 10-23 22s9 21 23 25c14-4 23-13 23-25s-9-22-23-22Z" fill="#BFC2BA"/>
+  <path d="M927 460v33M916 467c5 3 7 8 7 13M938 467c-5 3-7 8-7 13" stroke="#666D66" stroke-width="2"/>
+  <ellipse cx="934" cy="474" rx="8" ry="10" fill="#E4A466" fill-opacity=".8"/>
+  <text x="970" y="472" fill="#E5E8E1" font-family="Arial, sans-serif" font-size="10" font-weight="600">Slice 03</text>
+  <text x="970" y="489" fill="#9AA69B" font-family="Arial, sans-serif" font-size="9">Sequence context</text>
+  <rect x="886" y="544" width="239" height="52" rx="7" fill="#26372B"/>
+  <circle cx="904" cy="570" r="5" fill="#E4A466"/>
+  <text x="918" y="567" fill="#E5E8E1" font-family="Arial, sans-serif" font-size="9" font-weight="700">MODEL DEVELOPMENT</text>
+  <text x="918" y="582" fill="#A7B2A8" font-family="Arial, sans-serif" font-size="9">Research project · In progress</text>
+</svg>
